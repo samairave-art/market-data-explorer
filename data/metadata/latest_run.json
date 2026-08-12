@@ -1,0 +1,19 @@
+{
+    "source": "Yahoo Finance",
+    "adjusted_prices": true,
+    "start_date": "2025-01-01",
+    "end_date": "2026-01-01",
+    "tickers": [
+        "AAPL",
+        "MSFT",
+        "GOOGL",
+        "AMZN",
+        "NVDA",
+        "META",
+        "JPM",
+        "V",
+        "JNJ",
+        "TSLA"
+    ],
+    "downloaded_at_utc": "2026-08-12T03:01:10.905569+00:00"
+}

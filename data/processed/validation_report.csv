@@ -1,0 +1,11 @@
+,result
+prices_have_no_missing_values,True
+prices_have_no_duplicates,True
+dates_are_sorted,True
+prices_positive,True
+returns_have_no_infinite_values,True
+return_calculation_correct,True
+es95_below_var95,True
+es99_below_var99,True
+var99_below_var95,True
+drawdowns_non_positive,True
